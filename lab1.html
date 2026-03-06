@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №1</title>
+    <link rel="stylesheet" href="lab1.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo-area">
+            <span class="logo">MyWork</span>
+            <div class="author-tooltip">
+                <img src="photo1.jpg" alt="Фото автора">
+                <div class="author-info">
+                    <strong>Розробник:</strong><br>
+                    Данелюк Анна-Марія<br>
+                    Студентка ЧНУ
+                </div>
+            </div>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#math-task">Оператори (Подільність)</a></li>
+            <li><a href="#currency-task">Об'єкти (Гривні)</a></li>
+            <li><a href="#text-task">Рядки (Символи)</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section id="math-task" class="card">
+            <h2>Подільність натурального числа</h2>
+            <div class="task-description">
+                <strong>Умова:</strong> Перевірити число на подільність на 2, 3, 5, 9, 10.
+            </div>
+            <p class="instruction">Введіть число в поле нижче та натисніть кнопку "Обчислити".</p>
+            <div class="form-control">
+                <input type="number" id="numInput" placeholder="Наприклад: 45">
+                <button onclick="checkDivisibility()">Обчислити</button>
+            </div>
+            <div id="resDiv" class="result-box"></div>
+        </section>
+
+        <section id="currency-task" class="card">
+            <h2>Правопис грошової одиниці</h2>
+            <div class="task-description">
+                <strong>Умова:</strong> Вивід правильної форми слова "гривня" залежно від суми.
+            </div>
+            <p class="instruction">Введіть невід’ємне ціле число.</p>
+            <div class="form-control">
+                <input type="number" id="moneyInput" min="0" placeholder="Сума...">
+                <button onclick="formatHryvnia()">Сформувати</button>
+            </div>
+            <div id="resMoney" class="result-box"></div>
+        </section>
+
+        <section id="text-task" class="card">
+            <h2>Кількість символів у тексті</h2>
+            <div class="task-description">
+                <strong>Умова:</strong> Обчислити загальну довжину введеного рядка.
+            </div>
+            <p class="instruction">Просто почніть друкувати в полі нижче.</p>
+            <div class="form-control">
+                <textarea id="textInput" rows="4" oninput="countText()"></textarea>
+            </div>
+            <div id="resText" class="result-box">Кількість символів: 0</div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
